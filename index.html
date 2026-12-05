@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MR Digital Solutions — Création d'applications et de logiciels</title>
+<meta name="description" content="MR Digital Solutions conçoit et développe des applications mobiles et des logiciels.">
+<style>
+  :root { --bg:#f7f7fb; --card:#fff; --line:#e6e4ee; --text:#16141d; --muted:#666177; --accent:#3b4cca; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid var(--line); background:#fff; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; }
+  .brand { display:flex; align-items:center; gap:12px; font-weight:800; font-size:19px; letter-spacing:-.01em; color:var(--text); text-decoration:none; }
+  .mark { width:38px; height:38px; border-radius:10px; background:linear-gradient(135deg,#1f2a6b,#3b4cca); color:#fff;
+          display:grid; place-items:center; font-weight:800; font-size:15px; letter-spacing:.02em; }
+  nav a { color:var(--muted); text-decoration:none; margin-left:22px; font-size:15px; }
+  nav a:hover { color:var(--text); }
+  .hero { padding:84px 0 64px; }
+  .hero h1 { font-size:clamp(32px,5vw,50px); line-height:1.1; margin:0 0 18px; letter-spacing:-.03em; }
+  .hero p { font-size:19px; color:var(--muted); max-width:640px; margin:0; }
+  section { padding:40px 0; }
+  h2 { font-size:26px; letter-spacing:-.02em; margin:0 0 22px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; }
+  .card h3 { margin:0 0 6px; font-size:18px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  .app { display:flex; gap:16px; align-items:flex-start; }
+  .app img { width:64px; height:64px; border-radius:16px; flex:none; }
+  .tag { display:inline-block; margin-top:10px; font-size:13px; font-weight:600; color:var(--accent); background:#eef0ff; padding:3px 10px; border-radius:99px; }
+  .legal p { color:var(--muted); font-size:14px; margin:4px 0; }
+  footer { border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:14px; }
+  a { color:var(--accent); }
+  @media (max-width:560px) { nav { display:none; } .hero { padding:56px 0 40px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./"><span class="mark">MR</span>MR Digital Solutions</a>
+    <nav><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Des applications simples,<br>utiles et bien conçues.</h1>
+    <p>MR Digital Solutions conçoit et développe des applications mobiles et des logiciels, de l'idée à la publication.</p>
+  </div>
+
+  <section id="services">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card"><h3>Applications mobiles</h3><p>Applications Android pensées pour être rapides, claires et agréables à utiliser.</p></div>
+      <div class="card"><h3>Logiciels</h3><p>Programmes pour Windows et outils sur mesure qui simplifient le quotidien.</p></div>
+      <div class="card"><h3>Sites et interfaces</h3><p>Interfaces web modernes, adaptées au mobile comme à l'ordinateur.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Une question, un projet d'application ? Écrivez-nous :
+        <a href="mailto:mrdigitalsolutions.pro@gmail.com">mrdigitalsolutions.pro@gmail.com</a></p>
+    </div>
+  </section>
+
+  <section id="mentions" class="legal">
+    <h2>Mentions légales</h2>
+    <p><b>Éditeur :</b> Mohamed ROUBAOUI, entrepreneur individuel (EI), nom commercial « MR Digital Solutions ».</p>
+    <p><b>SIREN :</b> 834 059 453 · <b>Siège :</b> Meyzieu (69330), France</p>
+    <p><b>Contact :</b> mrdigitalsolutions.pro@gmail.com</p>
+    <p><b>Hébergement :</b> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+    <p>Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle.</p>
+    <p>Le nom et le logo « MR Digital Solutions » appartiennent à MR Digital Solutions.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 MR Digital Solutions. Tous droits réservés.</div></footer>
+</body>
+</html>
