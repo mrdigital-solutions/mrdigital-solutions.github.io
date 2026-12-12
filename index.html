@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060b18">
 <link rel="icon" type="image/png" href="favicon.png">
 <title>MR Digital Solutions — Applications, logiciels et sites internet</title>
 <meta name="description" content="MR Digital Solutions conçoit et développe des applications mobiles, des logiciels et des sites internet, de l'idée à la publication.">
@@ -96,13 +97,55 @@
   .barre i { width:8px; height:8px; border-radius:50%; background:#d4d2e2; } .barre i:first-child { background:#ff6b6b; } .barre i:nth-child(2) { background:#ffc145; } .barre i:nth-child(3) { background:#3fcf6e; }
   .barre span { flex:1; height:10px; margin-left:8px; border-radius:6px; background:#fff; }
   .nav img { width:100%; display:block; }
+  /* Thème sombre aux couleurs du logo (bleu) */
+  :root { --text:#eef3ff; --muted:#9fb0cf; --line:rgba(160,190,255,.14); --c1:#3d8bff; --c2:#1d6ff2; --bleu:#1d6ff2; }
+  body { background:#060b18; background-image:
+      radial-gradient(900px 600px at 0% 0%, rgba(29,111,242,.30), transparent 65%),
+      radial-gradient(800px 600px at 100% 35%, rgba(56,140,255,.18), transparent 65%),
+      radial-gradient(900px 700px at 20% 100%, rgba(29,111,242,.20), transparent 65%),
+      linear-gradient(180deg,#07101f 0%,#060b18 50%,#081226 100%);
+    background-attachment:fixed; }
+  header { background:rgba(6,11,24,.72); border-bottom:1px solid var(--line); }
+  nav a { color:#b9c6e0; } nav a:hover { color:#fff; }
+  a { color:#6aa8ff; }
+  h2 { color:#fff; }
+  .hero { border:1px solid rgba(120,170,255,.25); box-shadow:0 30px 80px rgba(29,111,242,.25);
+    background:radial-gradient(520px 320px at 88% 0%, rgba(120,190,255,.45), transparent 70%),
+               radial-gradient(520px 320px at 0% 100%, rgba(0,40,120,.6), transparent 70%),
+               linear-gradient(135deg,#0a1f52,#1550c8 55%,#1d6ff2); }
+  .btn { color:#0b3aa0; } .btn.btn2, .btn.btn-envoyer { color:#fff; }
+  .card, .projet { background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.035)); border:1px solid var(--line);
+    box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.06); backdrop-filter:blur(6px); }
+  .card h3, .projet h3 { color:#fff; }
+  .svc:hover, .projet:hover { box-shadow:0 18px 44px rgba(0,0,0,.45), 0 0 0 1px rgba(90,160,255,.35); }
+  .svc-visuel { border-bottom:1px solid var(--line); }
+  .v-mobile { background:radial-gradient(300px 200px at 50% 100%, rgba(29,111,242,.45), transparent 70%), linear-gradient(160deg,#0d1d3d,#0a1530); }
+  .v-logiciel { background:radial-gradient(300px 200px at 50% 60%, rgba(45,212,191,.25), transparent 70%), linear-gradient(160deg,#0c1f33,#0a1530); }
+  .v-site { background:radial-gradient(300px 200px at 50% 60%, rgba(150,110,255,.30), transparent 70%), linear-gradient(160deg,#141a3d,#0a1530); }
+  .tel, .ecran { border-color:#02050c; box-shadow:0 16px 36px rgba(0,0,0,.5); }
+  .socle { background:linear-gradient(#5b6784,#39435c); }
+  .nav { border-color:rgba(255,255,255,.12); box-shadow:0 16px 36px rgba(0,0,0,.5); }
+  .barre { background:#1a2236; border-bottom-color:rgba(255,255,255,.08); } .barre span { background:#0f1626; } .barre i { background:#3a4560; }
+  .tags span { color:#9cc4ff; background:rgba(29,111,242,.16); border:1px solid rgba(90,160,255,.22); }
+  .projet img { box-shadow:0 8px 20px rgba(0,0,0,.45); }
+  .mgp-l1 { color:#fff; } .mgp-l1 span { color:#2dd4bf; } .mgp-l2 { color:#5eead4; }
+  .contact { background:linear-gradient(160deg,rgba(29,111,242,.16),rgba(255,255,255,.03)); border:1px solid rgba(90,160,255,.25); }
+  #formContact input, #formContact select, #formContact textarea { background:rgba(4,9,20,.55); border:1px solid rgba(160,190,255,.2); color:var(--text); }
+  #formContact select option { background:#0b1428; color:#eef3ff; }
+  #formContact input::placeholder, #formContact textarea::placeholder { color:#6f7f9f; }
+  #formContact input:focus, #formContact select:focus, #formContact textarea:focus { border-color:#3d8bff; box-shadow:0 0 0 3px rgba(29,111,242,.3); }
+  .btn-envoyer { background:linear-gradient(135deg,#1d6ff2,#3d8bff); box-shadow:0 10px 26px rgba(29,111,242,.4); }
+  .form-etat.ok { color:#4ade80; } .form-etat.err { color:#ff7a7f; }
+  .card .contact-mail { border-top-color:rgba(160,190,255,.15); }
+  footer { background:rgba(3,7,16,.6); border-top:1px solid var(--line); }
+  .legal { color:#7d8bab; }
   @media (max-width:560px) { nav { display:none; } .hero { padding:48px 24px; } }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="./"><img class="logo" src="img/logo-mrds.png" alt="MR Digital Solutions" width="203" height="40"></a>
+    <a class="brand" href="./"><img class="logo" src="img/logo-mrds-blanc.png" alt="MR Digital Solutions" width="203" height="40"></a>
     <nav><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
@@ -206,7 +249,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="foot-top"><span class="brand small"><img class="logo" src="img/logo-mrds.png" alt="MR Digital Solutions" width="152" height="30"></span><span>© 2026 MR Digital Solutions. Tous droits réservés.</span></div>
+    <div class="foot-top"><span class="brand small"><img class="logo" src="img/logo-mrds-blanc.png" alt="MR Digital Solutions" width="152" height="30"></span><span>© 2026 MR Digital Solutions. Tous droits réservés.</span></div>
     <div class="legal" id="mentions">
       <b>Mentions légales</b> · Éditeur : MR Digital Solutions · SIREN 834 059 453 ·
       Contact : mrdigitalsolutions.pro@gmail.com · Hébergement : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis ·
