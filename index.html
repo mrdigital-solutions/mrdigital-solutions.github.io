@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="favicon.png">
 <title>MR Digital Solutions — Applications, logiciels et sites internet</title>
 <meta name="description" content="MR Digital Solutions conçoit et développe des applications mobiles, des logiciels et des sites internet, de l'idée à la publication.">
 <style>
@@ -56,13 +57,32 @@
   .tags { display:flex; flex-wrap:wrap; gap:6px; }
   .tags span { font-size:12px; font-weight:600; color:var(--c1); background:#eef0ff; padding:3px 10px; border-radius:999px; }
   @media (max-width:560px) { .projets { grid-template-columns:1fr; } .projet { flex-direction:column; } .btn2 { margin:10px 0 0; } }
+  .brand .logo { display:block; height:40px; width:auto; }
+  .brand.small .logo { height:30px; }
+  .card .contact-intro { margin:0 0 18px; color:var(--text); }
+  #formContact label { display:block; font-size:14px; font-weight:600; color:var(--text); margin-bottom:14px; }
+  #formContact input, #formContact select, #formContact textarea { display:block; width:100%; margin-top:6px; padding:11px 13px; font:inherit; font-weight:400; color:var(--text);
+    background:#fff; border:1px solid #d9d6ec; border-radius:11px; outline:none; transition:border-color .15s, box-shadow .15s; }
+  #formContact textarea { resize:vertical; min-height:120px; }
+  #formContact input:focus, #formContact select:focus, #formContact textarea:focus { border-color:var(--c2); box-shadow:0 0 0 3px rgba(123,92,255,.18); }
+  #formContact .invalide { border-color:#e5484d; }
+  .champs { display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+  .facult { font-weight:400; color:var(--muted); }
+  .piege { position:absolute !important; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .btn-envoyer { border:0; cursor:pointer; font:inherit; font-weight:700; color:#fff; background:linear-gradient(135deg,var(--c1),var(--c2)); }
+  .btn-envoyer:disabled { opacity:.6; cursor:wait; }
+  .card .form-etat { margin:14px 0 0; font-weight:600; min-height:1px; }
+  .form-etat.ok { color:#0f8a5f; } .form-etat.err { color:#c62f35; }
+  .card .form-note { margin:8px 0 0; font-size:12.5px; color:var(--muted); }
+  .card .contact-mail { margin:18px 0 0; padding-top:14px; border-top:1px solid rgba(59,76,202,.15); font-size:14px; }
+  @media (max-width:560px) { .champs { grid-template-columns:1fr; } .brand .logo { height:34px; } }
   @media (max-width:560px) { nav { display:none; } .hero { padding:48px 24px; } }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="./"><span class="mark">MR</span>MR Digital Solutions</a>
+    <a class="brand" href="./"><img class="logo" src="img/logo-mrds.png" alt="MR Digital Solutions" width="203" height="40"></a>
     <nav><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
@@ -141,8 +161,21 @@
   <section id="contact">
     <h2>Contact</h2>
     <div class="card contact">
-      <p>Une question, un projet d'application ? Écrivez-nous :
-        <a href="mailto:mrdigitalsolutions.pro@gmail.com">mrdigitalsolutions.pro@gmail.com</a></p>
+      <p class="contact-intro">Une question, un projet d'application, de logiciel ou de site internet ? Décrivez-le en quelques mots, nous vous répondons rapidement.</p>
+      <form id="formContact" novalidate>
+        <div class="champs">
+          <label>Nom *<input name="nom" autocomplete="name" required maxlength="100"></label>
+          <label>E-mail *<input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+          <label>Téléphone <span class="facult">(facultatif)</span><input name="tel" type="tel" autocomplete="tel" maxlength="30"></label>
+          <label>Votre projet<select name="projet"><option>Application mobile</option><option>Logiciel</option><option>Site internet</option><option>Autre</option></select></label>
+        </div>
+        <label>Message *<textarea name="message" rows="5" required maxlength="4000" placeholder="Votre idée, vos besoins, vos délais…"></textarea></label>
+        <label class="piege" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
+        <button class="btn btn-envoyer" type="submit">Envoyer le message</button>
+        <p class="form-etat" id="formEtat" role="status"></p>
+        <p class="form-note">Vos informations servent uniquement à vous répondre ; elles ne sont pas conservées sur ce site.</p>
+      </form>
+      <p class="contact-mail">Vous préférez l'e-mail ? <a href="mailto:mrdigitalsolutions.pro@gmail.com">mrdigitalsolutions.pro@gmail.com</a></p>
     </div>
   </section>
 
@@ -150,13 +183,45 @@
 
 <footer>
   <div class="wrap">
-    <div class="foot-top"><span class="brand small"><span class="mark">MR</span>MR Digital Solutions</span><span>© 2026 MR Digital Solutions. Tous droits réservés.</span></div>
+    <div class="foot-top"><span class="brand small"><img class="logo" src="img/logo-mrds.png" alt="MR Digital Solutions" width="152" height="30"></span><span>© 2026 MR Digital Solutions. Tous droits réservés.</span></div>
     <div class="legal" id="mentions">
       <b>Mentions légales</b> · Éditeur : MR Digital Solutions · SIREN 834 059 453 ·
       Contact : mrdigitalsolutions.pro@gmail.com · Hébergement : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis ·
-      Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle.
+      Ce site ne dépose aucun cookie. Les informations envoyées par le formulaire de contact (nom, e-mail, téléphone, message) sont transmises par e-mail à MR Digital Solutions, via Cloudflare et Google, uniquement pour répondre à la demande ; elles ne sont pas conservées sur le site.
     </div>
   </div>
 </footer>
+<script>
+(() => {
+  const f = document.getElementById('formContact'), etat = document.getElementById('formEtat');
+  const debut = Date.now();
+  const msg = (t, c) => { etat.textContent = t; etat.className = 'form-etat ' + (c || ''); };
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(f));
+    const erreurs = [];
+    f.querySelectorAll('.invalide').forEach((x) => x.classList.remove('invalide'));
+    if ((d.nom || '').trim().length < 2) erreurs.push('nom');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test((d.email || '').trim())) erreurs.push('email');
+    if ((d.message || '').trim().length < 10) erreurs.push('message');
+    if (erreurs.length) {
+      erreurs.forEach((n) => f.elements[n].classList.add('invalide'));
+      f.elements[erreurs[0]].focus();
+      return msg(erreurs[0] === 'email' ? 'Vérifiez votre adresse e-mail.' : erreurs[0] === 'message' ? 'Votre message est un peu court.' : 'Indiquez votre nom.', 'err');
+    }
+    const b = f.querySelector('button'); b.disabled = true; msg('Envoi en cours…');
+    try {
+      const r = await fetch('https://mygaragepro-verif.mrdigitalsolutions.workers.dev/contact', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...d, duree: Date.now() - debut }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (j.ok) { f.reset(); msg('Merci, votre message a bien été envoyé. Nous vous répondons rapidement.', 'ok'); }
+      else if (j.erreur === 'limite') msg('Trop de messages envoyés pour le moment. Réessayez plus tard ou écrivez-nous par e-mail.', 'err');
+      else msg("Le message n'a pas pu partir. Réessayez, ou écrivez-nous par e-mail.", 'err');
+    } catch { msg("Pas de connexion. Réessayez, ou écrivez-nous par e-mail.", 'err'); }
+    b.disabled = false;
+  });
+})();
+</script>
 </body>
 </html>
