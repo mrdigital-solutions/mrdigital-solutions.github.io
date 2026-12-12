@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://mrdigital-solutions.github.io/sitemap.xml
