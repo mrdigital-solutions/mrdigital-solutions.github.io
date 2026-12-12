@@ -77,6 +77,25 @@
   .card .form-note { margin:8px 0 0; font-size:12.5px; color:var(--muted); }
   .card .contact-mail { margin:18px 0 0; padding-top:14px; border-top:1px solid rgba(59,76,202,.15); font-size:14px; }
   @media (max-width:560px) { .champs { grid-template-columns:1fr; } .brand .logo { height:34px; } }
+  .svc { padding:0; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s, box-shadow .2s; }
+  .svc:hover { transform:translateY(-3px); box-shadow:0 14px 34px rgba(30,30,80,.12); }
+  .svc-texte { padding:20px 24px 24px; }
+  .svc-texte h3 { margin:0 0 6px; }
+  .svc-visuel { height:210px; position:relative; overflow:hidden; display:flex; justify-content:center; align-items:flex-end; border-bottom:1px solid var(--line); }
+  .v-mobile { background:linear-gradient(160deg,#eaf2ff,#f3eeff); }
+  .v-logiciel { background:linear-gradient(160deg,#e9f7f5,#eaf2ff); align-items:center; }
+  .v-site { background:linear-gradient(160deg,#fdf0f3,#f6eefc); align-items:flex-end; }
+  .tel { width:128px; height:250px; margin-bottom:-60px; border:6px solid #16142a; border-radius:24px; overflow:hidden; background:#fff; box-shadow:0 14px 30px rgba(22,20,42,.25); }
+  .tel img { width:100%; display:block; }
+  .ordi { width:78%; }
+  .ecran { border:6px solid #16142a; border-bottom-width:10px; border-radius:10px 10px 4px 4px; overflow:hidden; aspect-ratio:16/10; background:#fff; box-shadow:0 12px 26px rgba(22,20,42,.22); }
+  .ecran img { width:100%; height:100%; object-fit:cover; object-position:top left; display:block; }
+  .socle { height:8px; width:118%; margin-left:-9%; background:linear-gradient(#d7d6e2,#b9b7c9); border-radius:0 0 10px 10px; }
+  .nav { width:84%; margin-bottom:-14px; border-radius:10px 10px 0 0; overflow:hidden; background:#fff; box-shadow:0 12px 30px rgba(22,20,42,.2); border:1px solid #e4e2ef; }
+  .barre { height:22px; background:#f1f0f7; display:flex; align-items:center; gap:5px; padding:0 9px; border-bottom:1px solid #e4e2ef; }
+  .barre i { width:8px; height:8px; border-radius:50%; background:#d4d2e2; } .barre i:first-child { background:#ff6b6b; } .barre i:nth-child(2) { background:#ffc145; } .barre i:nth-child(3) { background:#3fcf6e; }
+  .barre span { flex:1; height:10px; margin-left:8px; border-radius:6px; background:#fff; }
+  .nav img { width:100%; display:block; }
   @media (max-width:560px) { nav { display:none; } .hero { padding:48px 24px; } }
 </style>
 </head>
@@ -97,10 +116,13 @@
 
   <section id="services">
     <h2>Services</h2>
-    <div class="grid">
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg></div><h3>Applications mobiles</h3><p>Applications Android pensées pour être rapides, claires et agréables à utiliser, jusqu'à la publication sur Google Play.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4M7 8l3 2-3 2M12 12h4"/></svg></div><h3>Logiciels</h3><p>Logiciels de gestion et outils sur mesure qui simplifient le quotidien des professionnels.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg></div><h3>Sites internet</h3><p>Sites vitrines, catalogues et applications web modernes, adaptés au mobile comme à l'ordinateur.</p></div>
+    <div class="grid svc-grid">
+      <div class="card svc"><div class="svc-visuel v-mobile"><div class="tel"><img src="img/svc-mobile.jpg" alt="Les Petits Explorateurs sur téléphone"></div></div>
+        <div class="svc-texte"><h3>Applications mobiles</h3><p>Applications Android pensées pour être rapides, claires et agréables à utiliser, jusqu'à la publication sur Google Play.</p></div></div>
+      <div class="card svc"><div class="svc-visuel v-logiciel"><div class="ordi"><div class="ecran"><img src="img/svc-logiciel.jpg" alt="MyGarage Pro sur ordinateur"></div><div class="socle"></div></div></div>
+        <div class="svc-texte"><h3>Logiciels</h3><p>Logiciels de gestion et outils sur mesure qui simplifient le quotidien des professionnels.</p></div></div>
+      <div class="card svc"><div class="svc-visuel v-site"><div class="nav"><div class="barre"><i></i><i></i><i></i><span></span></div><img src="img/svc-site.jpg" alt="Site de Kapto"></div></div>
+        <div class="svc-texte"><h3>Sites internet</h3><p>Sites vitrines, catalogues et applications web modernes, adaptés au mobile comme à l'ordinateur.</p></div></div>
     </div>
   </section>
 
