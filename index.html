@@ -49,6 +49,10 @@
   .projet-ico { display:grid; place-items:center; font-size:30px; background:linear-gradient(135deg,#fde2ec,#f3e8ff); }
   .projet h3 { margin:2px 0 6px; font-size:19px; }
   .projet p { margin:0 0 10px; color:var(--muted); font-size:15px; }
+  .mgp-nom { display:flex; flex-direction:column; line-height:1; margin:4px 0 10px !important; }
+  .mgp-l1 { font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif; font-weight:800; font-size:22px; letter-spacing:.04em; color:#0f1b2d; }
+  .mgp-l1 span { color:#14b8a6; }
+  .mgp-l2 { margin-top:5px; font-size:10px; font-weight:600; letter-spacing:.18em; color:#0d9488; }
   .tags { display:flex; flex-wrap:wrap; gap:6px; }
   .tags span { font-size:12px; font-weight:600; color:var(--c1); background:#eef0ff; padding:3px 10px; border-radius:999px; }
   @media (max-width:560px) { .projets { grid-template-columns:1fr; } .projet { flex-direction:column; } .btn2 { margin:10px 0 0; } }
@@ -85,7 +89,7 @@
     <div class="projets">
       <article class="projet">
         <img src="img/mygaragepro.png" alt="" width="64" height="64">
-        <div><h3>MyGarage Pro</h3>
+        <div><h3 class="mgp-nom" aria-label="MyGarage Pro"><span class="mgp-l1">MYGARAGE <span>PRO</span></span><span class="mgp-l2">GESTION DU GARAGE</span></h3>
         <p>Logiciel de gestion pour les garages de véhicules d'occasion : fichier clients et rappels, stock et marges, Cerfa préremplis, livre de police et dossier pour le comptable. Synchronisé entre ordinateur, téléphone et tablette, avec abonnement en ligne.</p>
         <div class="tags"><span>Logiciel</span><span>Ordinateur et mobile</span><span>Abonnement</span></div></div>
       </article>
